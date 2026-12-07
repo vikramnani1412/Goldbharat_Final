@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" parallel="tests" name="Suite">
+  <test thread-count="1" parallel="tests" name="Test">
+    <classes>
+      <class name="CheckingGold.HighlightListener"/>
+      <class name="CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest"/>
+      <class name="CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest"/>
+      <class name="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest"/>
+      <class name="CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
