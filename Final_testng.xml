@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <suite name="GoldBharath Suite" verbose="1">
 
+  <listeners>
+    <listener class-name="com.goldbharath.genericutilities.RetryTransformer"/>
+  </listeners>
+
   <test name="Gold Coins Flows" preserve-order="true">
     <classes>
       <class name="CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest"/>

@@ -1,11 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite thread-count="1" parallel="tests" name="Suite">
-  <test thread-count="1" parallel="tests" name="Test">
+
+  <listeners>
+    <listener class-name="com.goldbharath.genericutilities.RetryTransformer"/>
+  </listeners>
+
+  <test name="One Proprietor">
     <classes>
       <class name="CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest"/>
+    </classes>
+  </test>
+
+  <test name="Two PvtLtd">
+    <classes>
       <class name="CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest"/>
+    </classes>
+  </test>
+
+  <test name="Three LLP">
+    <classes>
       <class name="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest"/>
+    </classes>
+  </test>
+
+  <test name="Four Ltd">
+    <classes>
       <class name="CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest"/>
     </classes>
-  </test> <!-- Test -->
+  </test>
+  
 </suite> <!-- Suite -->
