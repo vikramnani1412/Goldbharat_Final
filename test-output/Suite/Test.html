@@ -1,0 +1,320 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>48/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Nov 17 16:18:30 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>2798 seconds (2798418 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest()'><b>loginUpdatingRejectedKycTest</b><br>Test class: Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>65</td>
+<td>Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@7a362b6b</td></tr>
+<tr>
+<td title='Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.RegisteringToGoldbharathTest()'><b>RegisteringToGoldbharathTest</b><br>Test class: Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest<br>Parameters: [9999999999, 9999999998, 9999999988, 9999999888, 9999998888, 9999988888, 9999888888, 9998888888, 9988888888, 9888888888, 9777777777, 9666666666, 9555555555, 9444444444, 9333333333, 9222222222, 9111111111, 9888889999, 9777778888, 9666669999]</td>
+<td></td>
+<td>156</td>
+<td>Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@60df60da</td></tr>
+<tr>
+<td title='Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest()'><b>loginUpdatingRejectedKycTest</b><br>Test class: Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>67</td>
+<td>Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@51fadaff</td></tr>
+<tr>
+<td title='Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingKycTest()'><b>loginUpdatingKycTest</b><br>Test class: Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>46</td>
+<td>Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@2bb3058</td></tr>
+<tr>
+<td title='Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminRejectingDistributorKycTest()'><b>loginToAdminRejectingDistributorKycTest</b><br>Test class: Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>20</td>
+<td>Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@7a362b6b</td></tr>
+<tr>
+<td title='Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails()'><b>adminAcceptingPickerDetails</b><br>Test class: Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>30</td>
+<td>Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@51fadaff</td></tr>
+<tr>
+<td title='Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.RegisteringToGoldbharathTest()'><b>RegisteringToGoldbharathTest</b><br>Test class: Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest<br>Parameters: [9999999999, 9999999998, 9999999988, 9999999888, 9999998888, 9999988888, 9999888888, 9998888888, 9988888888, 9888888888, 9777777777, 9666666666, 9555555555, 9444444444, 9333333333, 9222222222, 9111111111, 9888889999, 9777778888, 9666669999]</td>
+<td></td>
+<td>136</td>
+<td>Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@2bb3058</td></tr>
+<tr>
+<td title='Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest</b><br>Test class: Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>34</td>
+<td>Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@60df60da</td></tr>
+<tr>
+<td title='Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest()'><b>distributorUpdatingDeliveryDetailsTest</b><br>Test class: Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>34</td>
+<td>Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@2bb3058</td></tr>
+<tr>
+<td title='Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminRejectingDistributorKycTest()'><b>loginToAdminRejectingDistributorKycTest</b><br>Test class: Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>20</td>
+<td>Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@51fadaff</td></tr>
+<tr>
+<td title='Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest()'><b>loginUpdatingRejectedKycTest</b><br>Test class: Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>49</td>
+<td>Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@2bb3058</td></tr>
+<tr>
+<td title='Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest()'><b>distributorBookingGoldTest</b><br>Test class: Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>26</td>
+<td>Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@51fadaff</td></tr>
+<tr>
+<td title='Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminApproveKycAndGivingGoldAndSilverLimitTest()'><b>loginToAdminApproveKycAndGivingGoldAndSilverLimitTest</b><br>Test class: Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>159</td>
+<td>Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@60df60da</td></tr>
+<tr>
+<td title='Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest()'><b>distributorBookingGoldTest</b><br>Test class: Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>26</td>
+<td>Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@2bb3058</td></tr>
+<tr>
+<td title='Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails()'><b>adminAcceptingPickerDetails</b><br>Test class: Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>30</td>
+<td>Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@7a362b6b</td></tr>
+<tr>
+<td title='Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingKycTest()'><b>loginUpdatingKycTest</b><br>Test class: Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>63</td>
+<td>Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@51fadaff</td></tr>
+<tr>
+<td title='Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminApproveKycAndGivingGoldAndSilverLimitTest()'><b>loginToAdminApproveKycAndGivingGoldAndSilverLimitTest</b><br>Test class: Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>127</td>
+<td>Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@2bb3058</td></tr>
+<tr>
+<td title='Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest()'><b>distributorReUploadingPaymentDetailsTest</b><br>Test class: Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>33</td>
+<td>Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@60df60da</td></tr>
+<tr>
+<td title='Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest()'><b>distributorReUploadingPaymentDetailsTest</b><br>Test class: Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>34</td>
+<td>Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@2bb3058</td></tr>
+<tr>
+<td title='Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest()'><b>distributorReUploadingPaymentDetailsTest</b><br>Test class: Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>33</td>
+<td>Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@7a362b6b</td></tr>
+<tr>
+<td title='Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.RegisteringToGoldbharathTest()'><b>RegisteringToGoldbharathTest</b><br>Test class: Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest<br>Parameters: [9999999999, 9999999998, 9999999988, 9999999888, 9999998888, 9999988888, 9999888888, 9998888888, 9988888888, 9888888888, 9777777777, 9666666666, 9555555555, 9444444444, 9333333333, 9222222222, 9111111111, 9888889999, 9777778888, 9666669999]</td>
+<td></td>
+<td>154</td>
+<td>Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@7a362b6b</td></tr>
+<tr>
+<td title='Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest</b><br>Test class: Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>33</td>
+<td>Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@51fadaff</td></tr>
+<tr>
+<td title='Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest()'><b>distributorBuyingGoldTest</b><br>Test class: Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>54</td>
+<td>Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@60df60da</td></tr>
+<tr>
+<td title='Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest()'><b>distributorBuyingGoldTest</b><br>Test class: Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>54</td>
+<td>Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@7a362b6b</td></tr>
+<tr>
+<td title='Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingKycTest()'><b>loginUpdatingKycTest</b><br>Test class: Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>61</td>
+<td>Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@7a362b6b</td></tr>
+<tr>
+<td title='Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest()'><b>distributorBookingGoldTest</b><br>Test class: Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>28</td>
+<td>Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@60df60da</td></tr>
+<tr>
+<td title='Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminApproveKycAndGivingGoldAndSilverLimitTest()'><b>loginToAdminApproveKycAndGivingGoldAndSilverLimitTest</b><br>Test class: Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>142</td>
+<td>Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@7a362b6b</td></tr>
+<tr>
+<td title='Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest</b><br>Test class: Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>36</td>
+<td>Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@7a362b6b</td></tr>
+<tr>
+<td title='Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest</b><br>Test class: Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>33</td>
+<td>Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@7a362b6b</td></tr>
+<tr>
+<td title='Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest()'><b>distributorBookingGoldTest</b><br>Test class: Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>26</td>
+<td>Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@7a362b6b</td></tr>
+<tr>
+<td title='Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest()'><b>distributorBuyingGoldTest</b><br>Test class: Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>52</td>
+<td>Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@2bb3058</td></tr>
+<tr>
+<td title='Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminRejectingDistributorKycTest()'><b>loginToAdminRejectingDistributorKycTest</b><br>Test class: Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>20</td>
+<td>Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@60df60da</td></tr>
+<tr>
+<td title='Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminApproveKycAndGivingGoldAndSilverLimitTest()'><b>loginToAdminApproveKycAndGivingGoldAndSilverLimitTest</b><br>Test class: Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>158</td>
+<td>Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@51fadaff</td></tr>
+<tr>
+<td title='Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails()'><b>adminAcceptingPickerDetails</b><br>Test class: Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>33</td>
+<td>Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@2bb3058</td></tr>
+<tr>
+<td title='Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminRejectingDistributorKycTest()'><b>loginToAdminRejectingDistributorKycTest</b><br>Test class: Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>20</td>
+<td>Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@2bb3058</td></tr>
+<tr>
+<td title='Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails()'><b>adminAcceptingPickerDetails</b><br>Test class: Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>31</td>
+<td>Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@60df60da</td></tr>
+<tr>
+<td title='Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.RegisteringToGoldbharathTest()'><b>RegisteringToGoldbharathTest</b><br>Test class: Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest<br>Parameters: [9999999999, 9999999998, 9999999988, 9999999888, 9999998888, 9999988888, 9999888888, 9998888888, 9988888888, 9888888888, 9777777777, 9666666666, 9555555555, 9444444444, 9333333333, 9222222222, 9111111111, 9888889999, 9777778888, 9666669999]</td>
+<td></td>
+<td>128</td>
+<td>Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@51fadaff</td></tr>
+<tr>
+<td title='Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest()'><b>distributorUpdatingDeliveryDetailsTest</b><br>Test class: Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>30</td>
+<td>Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@7a362b6b</td></tr>
+<tr>
+<td title='Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest()'><b>distributorBuyingGoldTest</b><br>Test class: Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>54</td>
+<td>Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@51fadaff</td></tr>
+<tr>
+<td title='Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest()'><b>distributorUpdatingDeliveryDetailsTest</b><br>Test class: Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>34</td>
+<td>Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@60df60da</td></tr>
+<tr>
+<td title='Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest()'><b>loginUpdatingRejectedKycTest</b><br>Test class: Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>70</td>
+<td>Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@60df60da</td></tr>
+<tr>
+<td title='Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest</b><br>Test class: Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>58</td>
+<td>Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@60df60da</td></tr>
+<tr>
+<td title='Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest()'><b>distributorUpdatingDeliveryDetailsTest</b><br>Test class: Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>30</td>
+<td>Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@51fadaff</td></tr>
+<tr>
+<td title='Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingKycTest()'><b>loginUpdatingKycTest</b><br>Test class: Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>68</td>
+<td>Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@60df60da</td></tr>
+<tr>
+<td title='Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest</b><br>Test class: Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>33</td>
+<td>Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@2bb3058</td></tr>
+<tr>
+<td title='Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest</b><br>Test class: Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>65</td>
+<td>Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@2bb3058</td></tr>
+<tr>
+<td title='Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest</b><br>Test class: Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>36</td>
+<td>Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@51fadaff</td></tr>
+<tr>
+<td title='Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest()'><b>distributorReUploadingPaymentDetailsTest</b><br>Test class: Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>32</td>
+<td>Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@51fadaff</td></tr>
+</table><p>
+</body>
+</html>
