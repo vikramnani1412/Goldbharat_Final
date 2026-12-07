@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="GoldBharath Suite" verbose="1">
+
+  <test name="Gold Coins Flows" preserve-order="true">
+    <classes>
+      <class name="CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest"/>
+      <class name="CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest"/>
+      <class name="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest"/>
+      <class name="CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest"/>
+    </classes>
+  </test>
+
+  <test name="Silver Coins Flows" preserve-order="true">
+    <classes>
+      <class name="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest"/>
+      <class name="CheckingSilver.Two_RegisterAsPvtLtdBookingBuyingSilverCoinsFullWorkFlowTest"/>
+      <class name="CheckingSilver.Three_RegisterAsLLpBookingBuyingSilverCoinsFullWorkFlowTest"/>
+      <class name="CheckingSilver.Four_RegisterAsLtdBookingBuyingSilverCoinsFullWorkFlowTest"/>
+    </classes>
+  </test>
+
+</suite>

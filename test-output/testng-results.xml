@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-07T17:13:05 IST" name="Default suite" finished-at="2026-12-07T17:24:32 IST" duration-ms="687104">
+  <suite started-at="2026-12-07T17:30:16 IST" name="Default suite" finished-at="2026-12-07T17:39:42 IST" duration-ms="566073">
     <groups>
     </groups>
-    <test started-at="2026-12-07T17:13:05 IST" name="Default test" finished-at="2026-12-07T17:24:32 IST" duration-ms="687104">
-      <class name="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest">
-        <test-method signature="RegisteringToGoldbharathTest(java.util.List)[pri:1, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:13:06 IST" name="RegisteringToGoldbharathTest" data-provider="mobileNumbers" finished-at="2026-12-07T17:14:03 IST" duration-ms="56632" status="PASS">
+    <test started-at="2026-12-07T17:30:16 IST" name="Default test" finished-at="2026-12-07T17:39:42 IST" duration-ms="566073">
+      <class name="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest">
+        <test-method signature="RegisteringToGoldbharathTest(java.util.List)[pri:1, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:30:17 IST" name="RegisteringToGoldbharathTest" data-provider="mobileNumbers" finished-at="2026-12-07T17:31:12 IST" duration-ms="54732" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,99 +18,99 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- RegisteringToGoldbharathTest -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:14:03 IST" name="closeBrowser" finished-at="2026-12-07T17:14:03 IST" duration-ms="258" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:31:12 IST" name="closeBrowser" finished-at="2026-12-07T17:31:12 IST" duration-ms="334" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method signature="loginUpdatingKycTest()[pri:2, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:14:03 IST" name="loginUpdatingKycTest" finished-at="2026-12-07T17:15:16 IST" depends-on-methods="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.RegisteringToGoldbharathTest" duration-ms="72978" status="PASS">
+        <test-method signature="loginUpdatingKycTest()[pri:2, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:31:12 IST" name="loginUpdatingKycTest" finished-at="2026-12-07T17:32:00 IST" depends-on-methods="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest.RegisteringToGoldbharathTest" duration-ms="47591" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginUpdatingKycTest -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:15:16 IST" name="closeBrowser" finished-at="2026-12-07T17:15:16 IST" duration-ms="249" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:32:00 IST" name="closeBrowser" finished-at="2026-12-07T17:32:00 IST" duration-ms="386" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method signature="loginToAdminRejectingDistributorKycTest()[pri:3, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:15:16 IST" name="loginToAdminRejectingDistributorKycTest" finished-at="2026-12-07T17:15:40 IST" depends-on-methods="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingKycTest" duration-ms="23500" status="PASS">
+        <test-method signature="loginToAdminRejectingDistributorKycTest()[pri:3, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:32:00 IST" name="loginToAdminRejectingDistributorKycTest" finished-at="2026-12-07T17:32:21 IST" depends-on-methods="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest.loginUpdatingKycTest" duration-ms="20472" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginToAdminRejectingDistributorKycTest -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:15:40 IST" name="closeBrowser" finished-at="2026-12-07T17:15:40 IST" duration-ms="248" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:32:21 IST" name="closeBrowser" finished-at="2026-12-07T17:32:21 IST" duration-ms="275" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method signature="loginUpdatingRejectedKycTest()[pri:4, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:15:40 IST" name="loginUpdatingRejectedKycTest" finished-at="2026-12-07T17:16:58 IST" depends-on-methods="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminRejectingDistributorKycTest" duration-ms="77499" status="PASS">
+        <test-method signature="loginUpdatingRejectedKycTest()[pri:4, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:32:21 IST" name="loginUpdatingRejectedKycTest" finished-at="2026-12-07T17:33:10 IST" depends-on-methods="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest.loginToAdminRejectingDistributorKycTest" duration-ms="49455" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginUpdatingRejectedKycTest -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:16:58 IST" name="closeBrowser" finished-at="2026-12-07T17:16:58 IST" duration-ms="297" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:33:10 IST" name="closeBrowser" finished-at="2026-12-07T17:33:11 IST" duration-ms="233" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method signature="loginToAdminApproveKycAndGivingGoldAndSilverLimitTest()[pri:5, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:16:58 IST" name="loginToAdminApproveKycAndGivingGoldAndSilverLimitTest" finished-at="2026-12-07T17:19:47 IST" depends-on-methods="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest" duration-ms="169292" status="PASS">
+        <test-method signature="loginToAdminApproveKycAndGivingSilverLimitTest()[pri:5, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:33:11 IST" name="loginToAdminApproveKycAndGivingSilverLimitTest" finished-at="2026-12-07T17:35:18 IST" depends-on-methods="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest" duration-ms="127262" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- loginToAdminApproveKycAndGivingGoldAndSilverLimitTest -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:19:47 IST" name="closeBrowser" finished-at="2026-12-07T17:19:47 IST" duration-ms="218" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- closeBrowser -->
-        <test-method signature="distributorBookingGoldTest()[pri:6, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:19:47 IST" name="distributorBookingGoldTest" finished-at="2026-12-07T17:20:18 IST" depends-on-methods="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminApproveKycAndGivingGoldAndSilverLimitTest" duration-ms="30457" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- distributorBookingGoldTest -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:20:18 IST" name="closeBrowser" finished-at="2026-12-07T17:20:18 IST" duration-ms="344" status="PASS">
+        </test-method> <!-- loginToAdminApproveKycAndGivingSilverLimitTest -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:35:18 IST" name="closeBrowser" finished-at="2026-12-07T17:35:18 IST" duration-ms="304" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method signature="distributorBuyingGoldTest()[pri:7, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:20:18 IST" name="distributorBuyingGoldTest" finished-at="2026-12-07T17:21:21 IST" depends-on-methods="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest" duration-ms="62551" status="PASS">
+        <test-method signature="distributorBookingSilverTest()[pri:6, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:35:18 IST" name="distributorBookingSilverTest" finished-at="2026-12-07T17:35:45 IST" depends-on-methods="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest.loginToAdminApproveKycAndGivingSilverLimitTest" duration-ms="26460" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- distributorBuyingGoldTest -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:21:21 IST" name="closeBrowser" finished-at="2026-12-07T17:21:21 IST" duration-ms="290" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- closeBrowser -->
-        <test-method signature="adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()[pri:8, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:21:21 IST" name="adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest" finished-at="2026-12-07T17:21:59 IST" depends-on-methods="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest" duration-ms="38215" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:21:59 IST" name="closeBrowser" finished-at="2026-12-07T17:22:00 IST" duration-ms="192" status="PASS">
+        </test-method> <!-- distributorBookingSilverTest -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:35:45 IST" name="closeBrowser" finished-at="2026-12-07T17:35:45 IST" duration-ms="223" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method signature="distributorReUploadingPaymentDetailsTest()[pri:9, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:22:00 IST" name="distributorReUploadingPaymentDetailsTest" finished-at="2026-12-07T17:22:38 IST" depends-on-methods="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest" duration-ms="38081" status="PASS">
+        <test-method signature="distributorBuyingSilverTest()[pri:7, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:35:45 IST" name="distributorBuyingSilverTest" finished-at="2026-12-07T17:36:37 IST" depends-on-methods="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest.distributorBookingSilverTest" duration-ms="52375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- distributorBuyingSilverTest -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:36:37 IST" name="closeBrowser" finished-at="2026-12-07T17:36:38 IST" duration-ms="385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method signature="adminCheckingPurchasedQuantitySilverAndDeclinePaymentTest()[pri:8, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:36:38 IST" name="adminCheckingPurchasedQuantitySilverAndDeclinePaymentTest" finished-at="2026-12-07T17:37:11 IST" depends-on-methods="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest.distributorBuyingSilverTest" duration-ms="33303" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adminCheckingPurchasedQuantitySilverAndDeclinePaymentTest -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:37:11 IST" name="closeBrowser" finished-at="2026-12-07T17:37:11 IST" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method signature="distributorReUploadingPaymentDetailsTest()[pri:9, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:37:11 IST" name="distributorReUploadingPaymentDetailsTest" finished-at="2026-12-07T17:37:53 IST" depends-on-methods="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest.adminCheckingPurchasedQuantitySilverAndDeclinePaymentTest" duration-ms="41916" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- distributorReUploadingPaymentDetailsTest -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:22:38 IST" name="closeBrowser" finished-at="2026-12-07T17:22:38 IST" duration-ms="292" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:37:53 IST" name="closeBrowser" finished-at="2026-12-07T17:37:53 IST" duration-ms="252" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method signature="adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()[pri:10, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:22:38 IST" name="adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest" finished-at="2026-12-07T17:23:21 IST" depends-on-methods="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest" duration-ms="43583" status="PASS">
+        <test-method signature="adminCheckingPurchasedQuantitySilverAndConfirmPaymentTest()[pri:10, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:37:53 IST" name="adminCheckingPurchasedQuantitySilverAndConfirmPaymentTest" finished-at="2026-12-07T17:38:31 IST" depends-on-methods="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest" duration-ms="37449" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:23:21 IST" name="closeBrowser" finished-at="2026-12-07T17:23:22 IST" duration-ms="233" status="PASS">
+        </test-method> <!-- adminCheckingPurchasedQuantitySilverAndConfirmPaymentTest -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:38:31 IST" name="closeBrowser" finished-at="2026-12-07T17:38:31 IST" duration-ms="186" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method signature="distributorUpdatingDeliveryDetailsTest()[pri:11, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:23:22 IST" name="distributorUpdatingDeliveryDetailsTest" finished-at="2026-12-07T17:23:58 IST" depends-on-methods="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest" duration-ms="36568" status="PASS">
+        <test-method signature="distributorUpdatingDeliveryDetailsTest()[pri:11, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:38:31 IST" name="distributorUpdatingDeliveryDetailsTest" finished-at="2026-12-07T17:39:10 IST" depends-on-methods="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest.adminCheckingPurchasedQuantitySilverAndConfirmPaymentTest" duration-ms="39429" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- distributorUpdatingDeliveryDetailsTest -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:23:58 IST" name="closeBrowser" finished-at="2026-12-07T17:23:58 IST" duration-ms="196" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:39:10 IST" name="closeBrowser" finished-at="2026-12-07T17:39:11 IST" duration-ms="188" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method signature="adminAcceptingPickerDetails()[pri:12, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:23:58 IST" name="adminAcceptingPickerDetails" finished-at="2026-12-07T17:24:32 IST" depends-on-methods="CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest" duration-ms="33691" status="PASS">
+        <test-method signature="adminAcceptingPickerDetails()[pri:12, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:39:11 IST" name="adminAcceptingPickerDetails" finished-at="2026-12-07T17:39:42 IST" depends-on-methods="CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest" duration-ms="31393" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- adminAcceptingPickerDetails -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@46b61c56]" started-at="2026-12-07T17:24:32 IST" name="closeBrowser" finished-at="2026-12-07T17:24:32 IST" duration-ms="249" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest@2b175c00]" started-at="2026-12-07T17:39:42 IST" name="closeBrowser" finished-at="2026-12-07T17:39:42 IST" duration-ms="219" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-      </class> <!-- CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest -->
+      </class> <!-- CheckingSilver.One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
