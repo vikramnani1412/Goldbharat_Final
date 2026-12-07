@@ -3,11 +3,23 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Progs.All">
+      <class name="CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest">
         <methods>
-          <include name="Factorial"/>
+          <include name="loginUpdatingKycTest"/>
+          <include name="adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest"/>
+          <include name="loginToAdminApproveKycAndGivingGoldAndSilverLimitTest"/>
+          <include name="adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest"/>
+          <include name="closeBrowser"/>
+          <include name="loginUpdatingRejectedKycTest"/>
+          <include name="distributorBuyingGoldTest"/>
+          <include name="adminAcceptingPickerDetails"/>
+          <include name="RegisteringToGoldbharathTest"/>
+          <include name="distributorReUploadingPaymentDetailsTest"/>
+          <include name="loginToAdminRejectingDistributorKycTest"/>
+          <include name="distributorUpdatingDeliveryDetailsTest"/>
+          <include name="distributorBookingGoldTest"/>
         </methods>
-      </class> <!-- Progs.All -->
+      </class> <!-- CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
