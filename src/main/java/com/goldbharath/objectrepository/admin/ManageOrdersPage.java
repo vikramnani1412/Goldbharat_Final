@@ -722,6 +722,7 @@ public class ManageOrdersPage {
   			try {
   				DispatchedConfirmMsg = new WebDriverWait(driver, Duration.ofSeconds(20)).until(ExpectedConditions.visibilityOfElementLocated(dispatchedBtn));
   			} catch (org.openqa.selenium.TimeoutException e2) {
+  				System.out.println("Dispatched status not shown for Order ID " + OrderID + ". Row: " + rowText(driver, OrderID));
   				throw new AssertionError("Dispatched status not shown for Order ID " + OrderID + ". Row: " + rowText(driver, OrderID), e2);
   			}
   		}

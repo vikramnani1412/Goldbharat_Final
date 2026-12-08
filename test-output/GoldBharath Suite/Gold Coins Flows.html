@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Gold Coins Flows</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>48/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>34/2/14</td>
 </tr><tr>
-<td>Started on:</td><td>Tue Dec 08 12:26:47 IST 2026</td>
+<td>Started on:</td><td>Tue Dec 08 14:24:08 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>2932 seconds (2932452 ms)</td>
+<tr><td>Total time:</td><td>2275 seconds (2275635 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,121 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest()'><b>distributorBookingGoldTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: Cannot locate option with value: 500
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.findOptionsByValue(Select.java:307)
+	at org.openqa.selenium.support.ui.Select.selectByValue(Select.java:191)
+	at com.goldbharath.genericutilities.WebDriverUtility.handleDropdownByValue(WebDriverUtility.java:98)
+	at com.goldbharath.objectrepository.user.BookGoldPage.fetchingGoldLivePriceAndBookingGold(BookGoldPage.java:74)
+	at CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest(One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.java:513)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace416370147", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace416370147'><pre>org.openqa.selenium.NoSuchElementException: Cannot locate option with value: 500
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.findOptionsByValue(Select.java:307)
+	at org.openqa.selenium.support.ui.Select.selectByValue(Select.java:191)
+	at com.goldbharath.genericutilities.WebDriverUtility.handleDropdownByValue(WebDriverUtility.java:98)
+	at com.goldbharath.objectrepository.user.BookGoldPage.fetchingGoldLivePriceAndBookingGold(BookGoldPage.java:74)
+	at CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest(One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.java:513)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:280)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>25</td>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
+<tr>
+<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest()'><b>distributorBookingGoldTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: Cannot locate option with value: 500
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.findOptionsByValue(Select.java:307)
+	at org.openqa.selenium.support.ui.Select.selectByValue(Select.java:191)
+	at com.goldbharath.genericutilities.WebDriverUtility.handleDropdownByValue(WebDriverUtility.java:98)
+	at com.goldbharath.objectrepository.user.BookGoldPage.fetchingGoldLivePriceAndBookingGold(BookGoldPage.java:74)
+	at CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest(Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.java:534)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace908396861", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace908396861'><pre>org.openqa.selenium.NoSuchElementException: Cannot locate option with value: 500
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.findOptionsByValue(Select.java:307)
+	at org.openqa.selenium.support.ui.Select.selectByValue(Select.java:191)
+	at com.goldbharath.genericutilities.WebDriverUtility.handleDropdownByValue(WebDriverUtility.java:98)
+	at com.goldbharath.objectrepository.user.BookGoldPage.fetchingGoldLivePriceAndBookingGold(BookGoldPage.java:74)
+	at CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest(Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.java:534)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:280)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>24</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,245 +191,650 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminApproveKycAndGivingGoldAndSilverLimitTest()'><b>loginToAdminApproveKycAndGivingGoldAndSilverLimitTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>157</td>
-<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@7e4204e2</td></tr>
-<tr>
-<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.RegisteringToGoldbharathTest()'><b>RegisteringToGoldbharathTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest<br>Parameters: [9999999999, 9999999998, 9999999988, 9999999888, 9999998888, 9999988888, 9999888888, 9998888888, 9988888888, 9888888888, 9777777777, 9666666666, 9555555555, 9444444444, 9333333333, 9222222222, 9111111111, 9888889999, 9777778888, 9666669999]</td>
-<td></td>
-<td>82</td>
-<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@7dda48d9</td></tr>
-<tr>
-<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails()'><b>adminAcceptingPickerDetails</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>34</td>
-<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6e4566f1</td></tr>
-<tr>
-<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest()'><b>loginUpdatingRejectedKycTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>77</td>
-<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@7dda48d9</td></tr>
-<tr>
-<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest()'><b>distributorBuyingGoldTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>66</td>
-<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@7e4204e2</td></tr>
-<tr>
-<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest()'><b>distributorBookingGoldTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>30</td>
-<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@7dda48d9</td></tr>
-<tr>
-<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest()'><b>distributorReUploadingPaymentDetailsTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>37</td>
-<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@4b6e2263</td></tr>
-<tr>
 <td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.RegisteringToGoldbharathTest()'><b>RegisteringToGoldbharathTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest<br>Parameters: [9999999999, 9999999998, 9999999988, 9999999888, 9999998888, 9999988888, 9999888888, 9998888888, 9988888888, 9888888888, 9777777777, 9666666666, 9555555555, 9444444444, 9333333333, 9222222222, 9111111111, 9888889999, 9777778888, 9666669999]</td>
 <td></td>
-<td>79</td>
-<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@7e4204e2</td></tr>
-<tr>
-<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingKycTest()'><b>loginUpdatingKycTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>75</td>
-<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@7dda48d9</td></tr>
-<tr>
-<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest()'><b>distributorReUploadingPaymentDetailsTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>37</td>
-<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6e4566f1</td></tr>
-<tr>
-<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>38</td>
-<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6e4566f1</td></tr>
-<tr>
-<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest()'><b>distributorUpdatingDeliveryDetailsTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>36</td>
-<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@4b6e2263</td></tr>
-<tr>
-<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminApproveKycAndGivingGoldAndSilverLimitTest()'><b>loginToAdminApproveKycAndGivingGoldAndSilverLimitTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>191</td>
-<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@7dda48d9</td></tr>
+<td>40</td>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
 <tr>
 <td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminRejectingDistributorKycTest()'><b>loginToAdminRejectingDistributorKycTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
 <td>23</td>
-<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6e4566f1</td></tr>
+<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6239aba6</td></tr>
 <tr>
-<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminRejectingDistributorKycTest()'><b>loginToAdminRejectingDistributorKycTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest()'><b>distributorUpdatingDeliveryDetailsTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
-<td>23</td>
-<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@4b6e2263</td></tr>
+<td>36</td>
+<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@3e6104fc</td></tr>
 <tr>
-<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails()'><b>adminAcceptingPickerDetails</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
-<td>33</td>
-<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@4b6e2263</td></tr>
-<tr>
-<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest()'><b>distributorBuyingGoldTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>64</td>
-<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6e4566f1</td></tr>
-<tr>
-<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest()'><b>distributorBookingGoldTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>30</td>
-<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@7e4204e2</td></tr>
+<td>42</td>
+<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@3e6104fc</td></tr>
 <tr>
 <td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminApproveKycAndGivingGoldAndSilverLimitTest()'><b>loginToAdminApproveKycAndGivingGoldAndSilverLimitTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
 <td>190</td>
-<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@4b6e2263</td></tr>
+<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@3e6104fc</td></tr>
 <tr>
-<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
 <td>38</td>
-<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@7e4204e2</td></tr>
+<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@3e6104fc</td></tr>
+<tr>
+<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminRejectingDistributorKycTest()'><b>loginToAdminRejectingDistributorKycTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>23</td>
+<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@3e6104fc</td></tr>
+<tr>
+<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>38</td>
+<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6239aba6</td></tr>
+<tr>
+<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.RegisteringToGoldbharathTest()'><b>RegisteringToGoldbharathTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest<br>Parameters: [9999999999, 9999999998, 9999999988, 9999999888, 9999998888, 9999988888, 9999888888, 9998888888, 9988888888, 9888888888, 9777777777, 9666666666, 9555555555, 9444444444, 9333333333, 9222222222, 9111111111, 9888889999, 9777778888, 9666669999]</td>
+<td></td>
+<td>48</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
+<tr>
+<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest()'><b>loginUpdatingRejectedKycTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>82</td>
+<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@3e6104fc</td></tr>
+<tr>
+<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingKycTest()'><b>loginUpdatingKycTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>72</td>
+<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6239aba6</td></tr>
+<tr>
+<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>42</td>
+<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6239aba6</td></tr>
+<tr>
+<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails()'><b>adminAcceptingPickerDetails</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>34</td>
+<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6239aba6</td></tr>
+<tr>
+<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest()'><b>distributorReUploadingPaymentDetailsTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>38</td>
+<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6239aba6</td></tr>
+<tr>
+<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingKycTest()'><b>loginUpdatingKycTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>75</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
 <tr>
 <td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest()'><b>distributorBookingGoldTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
 <td>30</td>
-<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@4b6e2263</td></tr>
-<tr>
-<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>41</td>
-<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@7dda48d9</td></tr>
-<tr>
-<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest()'><b>distributorReUploadingPaymentDetailsTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>38</td>
-<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@7dda48d9</td></tr>
-<tr>
-<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest()'><b>loginUpdatingRejectedKycTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>57</td>
-<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@7e4204e2</td></tr>
-<tr>
-<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest()'><b>distributorUpdatingDeliveryDetailsTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>37</td>
-<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6e4566f1</td></tr>
+<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@3e6104fc</td></tr>
 <tr>
 <td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminRejectingDistributorKycTest()'><b>loginToAdminRejectingDistributorKycTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
-<td>24</td>
-<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@7dda48d9</td></tr>
+<td>23</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
 <tr>
-<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.RegisteringToGoldbharathTest()'><b>RegisteringToGoldbharathTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest<br>Parameters: [9999999999, 9999999998, 9999999988, 9999999888, 9999998888, 9999988888, 9999888888, 9998888888, 9988888888, 9888888888, 9777777777, 9666666666, 9555555555, 9444444444, 9333333333, 9222222222, 9111111111, 9888889999, 9777778888, 9666669999]</td>
+<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest()'><b>loginUpdatingRejectedKycTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
-<td>104</td>
-<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6e4566f1</td></tr>
+<td>75</td>
+<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6239aba6</td></tr>
 <tr>
-<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest()'><b>loginUpdatingRejectedKycTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
-<td>42</td>
-<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@7e4204e2</td></tr>
+<td>78</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
 <tr>
-<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest()'><b>distributorBuyingGoldTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingKycTest()'><b>loginUpdatingKycTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
-<td>64</td>
-<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@7dda48d9</td></tr>
+<td>55</td>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
 <tr>
-<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails()'><b>adminAcceptingPickerDetails</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
-<td>41</td>
-<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@4b6e2263</td></tr>
-<tr>
-<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest()'><b>loginUpdatingRejectedKycTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>83</td>
-<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@4b6e2263</td></tr>
-<tr>
-<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>37</td>
-<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@4b6e2263</td></tr>
+<td>34</td>
+<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@3e6104fc</td></tr>
 <tr>
 <td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminApproveKycAndGivingGoldAndSilverLimitTest()'><b>loginToAdminApproveKycAndGivingGoldAndSilverLimitTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
 <td>168</td>
-<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6e4566f1</td></tr>
-<tr>
-<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails()'><b>adminAcceptingPickerDetails</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>35</td>
-<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@7dda48d9</td></tr>
-<tr>
-<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingKycTest()'><b>loginUpdatingKycTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>71</td>
-<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6e4566f1</td></tr>
-<tr>
-<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails()'><b>adminAcceptingPickerDetails</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>33</td>
-<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@7e4204e2</td></tr>
-<tr>
-<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest()'><b>distributorReUploadingPaymentDetailsTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>38</td>
-<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@7e4204e2</td></tr>
-<tr>
-<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.RegisteringToGoldbharathTest()'><b>RegisteringToGoldbharathTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest<br>Parameters: [9999999999, 9999999998, 9999999988, 9999999888, 9999998888, 9999988888, 9999888888, 9998888888, 9988888888, 9888888888, 9777777777, 9666666666, 9555555555, 9444444444, 9333333333, 9222222222, 9111111111, 9888889999, 9777778888, 9666669999]</td>
-<td></td>
-<td>126</td>
-<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@4b6e2263</td></tr>
-<tr>
-<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest()'><b>distributorUpdatingDeliveryDetailsTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>38</td>
-<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@7e4204e2</td></tr>
-<tr>
-<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>41</td>
-<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6e4566f1</td></tr>
-<tr>
-<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest()'><b>distributorBuyingGoldTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>65</td>
-<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@4b6e2263</td></tr>
-<tr>
-<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
-<td></td>
-<td>38</td>
-<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@7dda48d9</td></tr>
+<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6239aba6</td></tr>
 <tr>
 <td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingKycTest()'><b>loginUpdatingKycTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
-<td>79</td>
-<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@4b6e2263</td></tr>
+<td>80</td>
+<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@3e6104fc</td></tr>
 <tr>
-<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest()'><b>loginUpdatingRejectedKycTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest()'><b>distributorBuyingGoldTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
-<td>76</td>
-<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6e4566f1</td></tr>
+<td>62</td>
+<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6239aba6</td></tr>
 <tr>
-<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest()'><b>distributorUpdatingDeliveryDetailsTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest()'><b>distributorUpdatingDeliveryDetailsTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
 <td>36</td>
-<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@7dda48d9</td></tr>
+<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6239aba6</td></tr>
 <tr>
-<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingKycTest()'><b>loginUpdatingKycTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.loginUpdatingRejectedKycTest()'><b>loginUpdatingRejectedKycTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
-<td>56</td>
-<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@7e4204e2</td></tr>
+<td>58</td>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
+<tr>
+<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminApproveKycAndGivingGoldAndSilverLimitTest()'><b>loginToAdminApproveKycAndGivingGoldAndSilverLimitTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>190</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
+<tr>
+<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest()'><b>distributorReUploadingPaymentDetailsTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>37</td>
+<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@3e6104fc</td></tr>
+<tr>
+<td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.RegisteringToGoldbharathTest()'><b>RegisteringToGoldbharathTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest<br>Parameters: [9999999999, 9999999998, 9999999988, 9999999888, 9999998888, 9999988888, 9999888888, 9998888888, 9988888888, 9888888888, 9777777777, 9666666666, 9555555555, 9444444444, 9333333333, 9222222222, 9111111111, 9888889999, 9777778888, 9666669999]</td>
+<td></td>
+<td>60</td>
+<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6239aba6</td></tr>
 <tr>
 <td title='CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest()'><b>distributorBookingGoldTest</b><br>Test class: CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
-<td>30</td>
-<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6e4566f1</td></tr>
+<td>32</td>
+<td>CheckingGold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest@6239aba6</td></tr>
+<tr>
+<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest()'><b>distributorBuyingGoldTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>62</td>
+<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@3e6104fc</td></tr>
+<tr>
+<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminApproveKycAndGivingGoldAndSilverLimitTest()'><b>loginToAdminApproveKycAndGivingGoldAndSilverLimitTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td></td>
+<td>153</td>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
 <tr>
 <td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.loginToAdminRejectingDistributorKycTest()'><b>loginToAdminRejectingDistributorKycTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
 <td></td>
+<td>23</td>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
+<tr>
+<td title='CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest.RegisteringToGoldbharathTest()'><b>RegisteringToGoldbharathTest</b><br>Test class: CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest<br>Parameters: [9999999999, 9999999998, 9999999988, 9999999888, 9999998888, 9999988888, 9999888888, 9998888888, 9988888888, 9888888888, 9777777777, 9666666666, 9555555555, 9444444444, 9333333333, 9222222222, 9111111111, 9888889999, 9777778888, 9666669999]</td>
+<td></td>
+<td>71</td>
+<td>CheckingGold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest@3e6104fc</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest()'><b>distributorReUploadingPaymentDetailsTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>java.lang.Throwable: Method CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e depends on not successfully finished methods 
+[CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace226230494", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace226230494'><pre>java.lang.Throwable: Method CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e depends on not successfully finished methods 
+[CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
+<tr>
+<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest()'><b>distributorBuyingGoldTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>java.lang.Throwable: Method CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade depends on not successfully finished methods 
+[CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2112179175", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2112179175'><pre>java.lang.Throwable: Method CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade depends on not successfully finished methods 
+[CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
+<tr>
+<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest()'><b>distributorReUploadingPaymentDetailsTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>java.lang.Throwable: Method CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade depends on not successfully finished methods 
+[CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace404100117", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace404100117'><pre>java.lang.Throwable: Method CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade depends on not successfully finished methods 
+[CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
+<tr>
+<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>java.lang.Throwable: Method CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade depends on not successfully finished methods 
+[CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1004780164", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1004780164'><pre>java.lang.Throwable: Method CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade depends on not successfully finished methods 
+[CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
+<tr>
+<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest()'><b>distributorUpdatingDeliveryDetailsTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>java.lang.Throwable: Method CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade depends on not successfully finished methods 
+[CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace45375198", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace45375198'><pre>java.lang.Throwable: Method CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade depends on not successfully finished methods 
+[CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
+<tr>
+<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest()'><b>distributorBookingGoldTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: Cannot locate option with value: 500
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.findOptionsByValue(Select.java:307)
+	at org.openqa.selenium.support.ui.Select.selectByValue(Select.java:191)
+	at com.goldbharath.genericutilities.WebDriverUtility.handleDropdownByValue(WebDriverUtility.java:98)
+	at com.goldbharath.objectrepository.user.BookGoldPage.fetchingGoldLivePriceAndBookingGold(BookGoldPage.java:74)
+	at CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest(One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.java:513)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace305989654", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace305989654'><pre>org.openqa.selenium.NoSuchElementException: Cannot locate option with value: 500
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.findOptionsByValue(Select.java:307)
+	at org.openqa.selenium.support.ui.Select.selectByValue(Select.java:191)
+	at com.goldbharath.genericutilities.WebDriverUtility.handleDropdownByValue(WebDriverUtility.java:98)
+	at com.goldbharath.objectrepository.user.BookGoldPage.fetchingGoldLivePriceAndBookingGold(BookGoldPage.java:74)
+	at CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest(One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.java:513)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
 <td>24</td>
-<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@7e4204e2</td></tr>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
+<tr>
+<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest()'><b>distributorUpdatingDeliveryDetailsTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>java.lang.Throwable: Method CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e depends on not successfully finished methods 
+[CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace560990653", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace560990653'><pre>java.lang.Throwable: Method CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e depends on not successfully finished methods 
+[CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
+<tr>
+<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest()'><b>distributorBookingGoldTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: Cannot locate option with value: 500
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.findOptionsByValue(Select.java:307)
+	at org.openqa.selenium.support.ui.Select.selectByValue(Select.java:191)
+	at com.goldbharath.genericutilities.WebDriverUtility.handleDropdownByValue(WebDriverUtility.java:98)
+	at com.goldbharath.objectrepository.user.BookGoldPage.fetchingGoldLivePriceAndBookingGold(BookGoldPage.java:74)
+	at CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest(Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.java:534)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1213292028", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1213292028'><pre>org.openqa.selenium.NoSuchElementException: Cannot locate option with value: 500
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.5.1&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.findOptionsByValue(Select.java:307)
+	at org.openqa.selenium.support.ui.Select.selectByValue(Select.java:191)
+	at com.goldbharath.genericutilities.WebDriverUtility.handleDropdownByValue(WebDriverUtility.java:98)
+	at com.goldbharath.objectrepository.user.BookGoldPage.fetchingGoldLivePriceAndBookingGold(BookGoldPage.java:74)
+	at CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest(Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.java:534)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>24</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
+<tr>
+<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest()'><b>distributorBuyingGoldTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>java.lang.Throwable: Method CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e depends on not successfully finished methods 
+[CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1640299572", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1640299572'><pre>java.lang.Throwable: Method CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e depends on not successfully finished methods 
+[CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBookingGoldTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
+<tr>
+<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>java.lang.Throwable: Method CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade depends on not successfully finished methods 
+[CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1623572757", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1623572757'><pre>java.lang.Throwable: Method CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade depends on not successfully finished methods 
+[CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
+<tr>
+<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>java.lang.Throwable: Method CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e depends on not successfully finished methods 
+[CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace702392974", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace702392974'><pre>java.lang.Throwable: Method CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e depends on not successfully finished methods 
+[CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorReUploadingPaymentDetailsTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
+<tr>
+<td title='CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails()'><b>adminAcceptingPickerDetails</b><br>Test class: CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>java.lang.Throwable: Method CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade depends on not successfully finished methods 
+[CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1370631942", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1370631942'><pre>java.lang.Throwable: Method CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade depends on not successfully finished methods 
+[CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest() on instance CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest@49c66ade</td></tr>
+<tr>
+<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails()'><b>adminAcceptingPickerDetails</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>java.lang.Throwable: Method CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e depends on not successfully finished methods 
+[CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace613131516", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace613131516'><pre>java.lang.Throwable: Method CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminAcceptingPickerDetails() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e depends on not successfully finished methods 
+[CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorUpdatingDeliveryDetailsTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
+<tr>
+<td title='CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest()'><b>adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest</b><br>Test class: CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest</td>
+<td><div><pre>java.lang.Throwable: Method CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e depends on not successfully finished methods 
+[CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1760173749", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1760173749'><pre>java.lang.Throwable: Method CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e depends on not successfully finished methods 
+[CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest.distributorBuyingGoldTest() on instance CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest@181e731e</td></tr>
 </table><p>
 </body>
 </html>

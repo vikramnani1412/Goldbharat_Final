@@ -1,5 +1,6 @@
 package com.goldbharath.objectrepository.user;
 
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -148,6 +149,25 @@ public class KycAsPvtLtdPage {
 		return SubmitBtn;
 	}
 
+	// ---------- scroll helpers ----------
+	private void scrollToElement(WebDriver driver, WebElement element)
+	{
+		((JavascriptExecutor) driver).executeScript(
+				"arguments[0].scrollIntoView({block:'center', inline:'center'});", element);
+	}
+
+	private void scrollAndClick(WebDriver driver, WebElement element)
+	{
+		scrollToElement(driver, element);
+		element.click();
+	}
+
+	private void scrollAndType(WebDriver driver, WebElement element, String text)
+	{
+		scrollToElement(driver, element);
+		element.sendKeys(text);
+	}
+
 	// Business Library
 	
 	public void PvtLtdKyc(WebDriver driver, String Name, String MobileNo, String AadharNo, String PanNo, String SecondDirectorName, String GstNo, String CIN, String BankName, String AccountNo, String IfscCode, String AcHolderName) throws Exception
@@ -158,45 +178,45 @@ public class KycAsPvtLtdPage {
 		
 		
 		Thread.sleep(2000);
-		TypeDrpDwn.click();
+		scrollAndClick(driver, TypeDrpDwn);
 		Thread.sleep(2000);
-		SelectPvtLtd.click();
+		scrollAndClick(driver, SelectPvtLtd);
 		Thread.sleep(2000);
-		DirectorNameEdt.sendKeys(Name);
+		scrollAndType(driver, DirectorNameEdt, Name);
 		Thread.sleep(2000);
-		DirectorMobileNumberEdt.sendKeys(MobileNo);
+		scrollAndType(driver, DirectorMobileNumberEdt, MobileNo);
 		Thread.sleep(2000);
-		DirectorAadharNumberEdt.sendKeys(AadharNo);
+		scrollAndType(driver, DirectorAadharNumberEdt, AadharNo);
 		Thread.sleep(2000);
-		UploadAadharFrontSideImage.sendKeys(AadharImagePath);
+		scrollAndType(driver, UploadAadharFrontSideImage, AadharImagePath);
 		Thread.sleep(2000);
-		UploadAadharBackSideImage.sendKeys(AadharImagePath);
+		scrollAndType(driver, UploadAadharBackSideImage, AadharImagePath);
 		Thread.sleep(2000);
-		PanNumberEdt.sendKeys(PanNo);
+		scrollAndType(driver, PanNumberEdt, PanNo);
 		Thread.sleep(2000);
-		UploadPanImage.sendKeys(PanimagePath);
+		scrollAndType(driver, UploadPanImage, PanimagePath);
 		Thread.sleep(2000);
-		SecondDirectorNameEdt.sendKeys(SecondDirectorName);
+		scrollAndType(driver, SecondDirectorNameEdt, SecondDirectorName);
 		Thread.sleep(2000);
-		EnterGSTNumberEdt.sendKeys(GstNo);
+		scrollAndType(driver, EnterGSTNumberEdt, GstNo);
 		Thread.sleep(2000);
-		UploadGstImage.sendKeys(PanimagePath);
+		scrollAndType(driver, UploadGstImage, PanimagePath);
 		Thread.sleep(2000);
-		CompanyCinEdt.sendKeys(CIN);
+		scrollAndType(driver, CompanyCinEdt, CIN);
 		Thread.sleep(2000);
-		UploadCINimage.sendKeys(PanimagePath);
+		scrollAndType(driver, UploadCINimage, PanimagePath);
 		Thread.sleep(2000);
-		UploadYourImage.sendKeys(AadharImagePath);
+		scrollAndType(driver, UploadYourImage, AadharImagePath);
 		Thread.sleep(2000);
-		EnterBankNameEdt.sendKeys(BankName);
+		scrollAndType(driver, EnterBankNameEdt, BankName);
 		Thread.sleep(2000);
-		EnterAcNumberEdt.sendKeys(AccountNo);
+		scrollAndType(driver, EnterAcNumberEdt, AccountNo);
 		Thread.sleep(2000);
-		EnterIFSCCodeEdt.sendKeys(IfscCode);
+		scrollAndType(driver, EnterIFSCCodeEdt, IfscCode);
 		Thread.sleep(2000);
-	    AccountHolderNameEdt.sendKeys(AcHolderName);
+	    scrollAndType(driver, AccountHolderNameEdt, AcHolderName);
 	    Thread.sleep(2000);
-//	    wUtil.scrollToParticularWebElement(driver, SubmitBtn);
+	    scrollToElement(driver, SubmitBtn);
 	    Thread.sleep(2000);
 	    wUtil.clickOnParticularWebElementUsingActionsClass(driver, SubmitBtn);
 	    Thread.sleep(2000);
@@ -254,5 +274,59 @@ public class KycAsPvtLtdPage {
 	    wUtil.clickOnParticularWebElementUsingActionsClass(driver, SubmitBtn);
 	    Thread.sleep(2000);
 	}
+	
+	
+//	public void PvtLtdKycAfterRejected(WebDriver driver, String Name, String MobileNo, String AadharNo, String PanNo, String SecondDirectorName, String GstNo, String CIN, String BankName, String AccountNo, String IfscCode, String AcHolderName) throws Exception
+//	{
+//		WebDriverUtility wUtil = new WebDriverUtility();
+//		String PanimagePath = System.getProperty("user.dir")+ "/src/test/resources/assets/PAN_Card.jpeg";
+//		String AadharImagePath = System.getProperty("user.dir")+ "/src/test/resources/assets/Aadhaar_Card.jpeg";
+//		
+//		Thread.sleep(2000);
+//		scrollAndClick(driver, ClickHereLnk);
+//		Thread.sleep(2000);
+//		scrollAndClick(driver, TypeDrpDwn);
+//		Thread.sleep(2000);
+//		scrollAndClick(driver, SelectPvtLtd);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, DirectorNameEdt, Name);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, DirectorMobileNumberEdt, MobileNo);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, DirectorAadharNumberEdt, AadharNo);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, UploadAadharFrontSideImage, AadharImagePath);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, UploadAadharBackSideImage, AadharImagePath);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, PanNumberEdt, PanNo);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, UploadPanImage, PanimagePath);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, SecondDirectorNameEdt, SecondDirectorName);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, EnterGSTNumberEdt, GstNo);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, UploadGstImage, PanimagePath);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, CompanyCinEdt, CIN);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, UploadCINimage, PanimagePath);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, UploadYourImage, AadharImagePath);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, EnterBankNameEdt, BankName);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, EnterAcNumberEdt, AccountNo);
+//		Thread.sleep(2000);
+//		scrollAndType(driver, EnterIFSCCodeEdt, IfscCode);
+//		Thread.sleep(2000);
+//	    scrollAndType(driver, AccountHolderNameEdt, AcHolderName);
+//	    Thread.sleep(2000);
+//	    scrollToElement(driver, SubmitBtn);
+//	    Thread.sleep(2000);
+//	    wUtil.clickOnParticularWebElementUsingActionsClass(driver, SubmitBtn);
+//	    Thread.sleep(2000);
+//	}
 	
 }

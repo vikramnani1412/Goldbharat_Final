@@ -3,23 +3,23 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest">
+      <class name="Silver.Two_RegisterAsPvtLtdBookingBuyingSilverCoinsFullWorkFlowTest">
         <methods>
-          <include name="loginUpdatingKycTest"/>
-          <include name="adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest"/>
-          <include name="loginToAdminApproveKycAndGivingGoldAndSilverLimitTest"/>
-          <include name="adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest"/>
-          <include name="closeBrowser"/>
-          <include name="loginUpdatingRejectedKycTest"/>
-          <include name="distributorBuyingGoldTest"/>
-          <include name="adminAcceptingPickerDetails"/>
-          <include name="RegisteringToGoldbharathTest"/>
-          <include name="distributorReUploadingPaymentDetailsTest"/>
           <include name="loginToAdminRejectingDistributorKycTest"/>
+          <include name="distributorReUploadingPaymentDetailsTest"/>
+          <include name="RegisteringToGoldbharathTest"/>
+          <include name="adminAcceptingPickerDetails"/>
           <include name="distributorUpdatingDeliveryDetailsTest"/>
-          <include name="distributorBookingGoldTest"/>
+          <include name="adminCheckingPurchasedQuantitySilverAndDeclinePaymentTest"/>
+          <include name="distributorBuyingSilverTest"/>
+          <include name="loginToAdminApproveKycAndGivingSilverLimitTest"/>
+          <include name="loginUpdatingKycTest"/>
+          <include name="distributorBookingSilverTest"/>
+          <include name="loginUpdatingRejectedKycTest"/>
+          <include name="closeBrowser"/>
+          <include name="adminCheckingPurchasedQuantitySilverAndConfirmPaymentTest"/>
         </methods>
-      </class> <!-- CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest -->
+      </class> <!-- Silver.Two_RegisterAsPvtLtdBookingBuyingSilverCoinsFullWorkFlowTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

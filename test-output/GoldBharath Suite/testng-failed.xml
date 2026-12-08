@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [GoldBharath Suite]">
+  <listeners>
+    <listener class-name="com.goldbharath.genericutilities.RetryTransformer"/>
+  </listeners>
+  <test thread-count="5" name="Gold Coins Flows(failed)">
+    <classes>
+      <class name="CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest">
+        <methods>
+          <include name="loginUpdatingKycTest"/>
+          <include name="adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest"/>
+          <include name="loginToAdminApproveKycAndGivingGoldAndSilverLimitTest"/>
+          <include name="adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest"/>
+          <include name="closeBrowser"/>
+          <include name="loginUpdatingRejectedKycTest"/>
+          <include name="distributorBuyingGoldTest"/>
+          <include name="adminAcceptingPickerDetails"/>
+          <include name="RegisteringToGoldbharathTest"/>
+          <include name="distributorReUploadingPaymentDetailsTest"/>
+          <include name="loginToAdminRejectingDistributorKycTest"/>
+          <include name="distributorUpdatingDeliveryDetailsTest"/>
+          <include name="distributorBookingGoldTest"/>
+        </methods>
+      </class> <!-- CheckingGold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest -->
+      <class name="CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest">
+        <methods>
+          <include name="loginToAdminApproveKycAndGivingGoldAndSilverLimitTest"/>
+          <include name="distributorBookingGoldTest"/>
+          <include name="distributorBuyingGoldTest"/>
+          <include name="adminAcceptingPickerDetails"/>
+          <include name="RegisteringToGoldbharathTest"/>
+          <include name="loginToAdminRejectingDistributorKycTest"/>
+          <include name="distributorReUploadingPaymentDetailsTest"/>
+          <include name="adminCheckingPurchasedQuantityGoldAndConfirmPaymentTest"/>
+          <include name="closeBrowser"/>
+          <include name="distributorUpdatingDeliveryDetailsTest"/>
+          <include name="loginUpdatingRejectedKycTest"/>
+          <include name="loginUpdatingKycTest"/>
+          <include name="adminCheckingPurchasedQuantityGoldAndDeclinePaymentTest"/>
+        </methods>
+      </class> <!-- CheckingGold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest -->
+    </classes>
+  </test> <!-- Gold Coins Flows(failed) -->
+</suite> <!-- Failed suite [GoldBharath Suite] -->

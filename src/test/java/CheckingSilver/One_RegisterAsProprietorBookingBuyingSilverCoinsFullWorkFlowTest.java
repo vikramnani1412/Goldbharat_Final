@@ -8,6 +8,11 @@ import java.util.Map;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.Dimension;
+import org.openqa.selenium.ElementClickInterceptedException;
+import org.openqa.selenium.ElementNotInteractableException;
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.StaleElementReferenceException;
+import org.openqa.selenium.TimeoutException;
 import org.openqa.selenium.Point;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -127,10 +132,35 @@ public class One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest {
                         .executeScript("return document.readyState").equals("complete"));
     }
 
+    // Screen-size-proof click: waits, scrolls the element to the centre of the viewport, clicks,
+    // and falls back to a JavaScript click if something (sticky header, overlay, small screen) blocks it
+    private void scrollIntoView(WebElement element) {
+        ((JavascriptExecutor) driver).executeScript(
+                "arguments[0].scrollIntoView({block: 'center', inline: 'center'});", element);
+    }
+
+    private void safeClick(WebElement element) throws ElementClickInterceptedException {
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(WAIT_TIME));
+        wait.ignoring(StaleElementReferenceException.class);
+        try {
+            wait.until(ExpectedConditions.visibilityOf(element));
+            scrollIntoView(element);
+            wait.until(ExpectedConditions.elementToBeClickable(element)).click();
+        } catch (ElementNotInteractableException
+                 | StaleElementReferenceException | TimeoutException e) {
+            scrollIntoView(element);
+            ((JavascriptExecutor) driver).executeScript("arguments[0].click();", element);
+        }
+    }
+
+    private void safeClick(By locator) {
+        safeClick(new WebDriverWait(driver, Duration.ofSeconds(WAIT_TIME))
+                .until(ExpectedConditions.presenceOfElementLocated(locator)));
+    }
+
     private void clickRegisterButton() {
         By registerButton = By.xpath("//button[normalize-space()='Register']");
-        new WebDriverWait(driver, Duration.ofSeconds(WAIT_TIME))
-                .until(ExpectedConditions.elementToBeClickable(registerButton)).click();
+        safeClick(registerButton);
     }
 
     // Test Data Provider
@@ -264,9 +294,7 @@ public class One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest {
             com.goldbharath.objectrepository.admin.DashboardPage adminDashboardPage =
                     new com.goldbharath.objectrepository.admin.DashboardPage(driver);
 
-            new WebDriverWait(driver, Duration.ofSeconds(WAIT_TIME))
-                    .until(ExpectedConditions.elementToBeClickable(
-                            adminDashboardPage.getAllDistributorLnk())).click();
+            safeClick(adminDashboardPage.getAllDistributorLnk());
 
             ManageDistributorPage manageDistributorPage = new ManageDistributorPage(driver);
             manageDistributorPage.clickOnRecentlyRegisteredAndKycCompletedDistributor(
@@ -362,9 +390,7 @@ public class One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest {
             com.goldbharath.objectrepository.admin.DashboardPage adminDashboardPage =
                     new com.goldbharath.objectrepository.admin.DashboardPage(driver);
 
-            new WebDriverWait(driver, Duration.ofSeconds(WAIT_TIME))
-                    .until(ExpectedConditions.elementToBeClickable(
-                            adminDashboardPage.getAllDistributorLnk())).click();
+            safeClick(adminDashboardPage.getAllDistributorLnk());
 
             ManageDistributorPage manageDistributorPage = new ManageDistributorPage(driver);
             manageDistributorPage.clickOnRecentlyRegisteredAndKycCompletedDistributor(
@@ -457,7 +483,7 @@ public class One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest {
             new DashboardPage(driver).clickOnBuySilverBtn(driver);
             Thread.sleep(2000);
 
-            new whatWouldYouLikeToBuyPage(driver).getSilverCoinsEle().click();
+            safeClick(new whatWouldYouLikeToBuyPage(driver).getSilverCoinsEle());
             Thread.sleep(2000);
 
             BuildYourSilverCoinCombinationPage bPage = new BuildYourSilverCoinCombinationPage(driver);
@@ -470,7 +496,7 @@ public class One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest {
             bPage.increaseSilverGramsAccToWeight(driver, "100", 1);
 
             Thread.sleep(2000);
-            bPage.getContinueBtn().click();
+            safeClick(bPage.getContinueBtn());
             Thread.sleep(2000);
 
             new ReviewYourSilverOrderPage(driver).takeAllDetailsAndClickProceedBtn(driver);
@@ -599,7 +625,7 @@ public class One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest {
             waitForPageLoad();
 
             DashboardPage dbPage = new DashboardPage(driver);
-            dbPage.getUserProfileImg().click();
+            safeClick(dbPage.getUserProfileImg());
             Thread.sleep(2000);
 
             openSilverOrdersPage(dbPage);
@@ -707,7 +733,7 @@ public class One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest {
             waitForPageLoad();
 
             DashboardPage dbPage = new DashboardPage(driver);
-            dbPage.getUserProfileImg().click();
+            safeClick(dbPage.getUserProfileImg());
             Thread.sleep(2000);
 
             openSilverOrdersPage(dbPage);
@@ -789,10 +815,10 @@ public class One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest {
 
         if (!silverLinks.isEmpty() && silverLinks.get(0).isDisplayed()) {
             System.out.println("Opening silver orders link: " + silverLinks.get(0).getText().trim());
-            silverLinks.get(0).click();
+            safeClick(silverLinks.get(0));
         } else {
             System.out.println("No separate silver orders link found, using coin orders link.");
-            dbPage.getCoinOrdersLnk().click();
+            safeClick(dbPage.getCoinOrdersLnk());
             Thread.sleep(2000);
 
             // If the orders page has a Silver tab / toggle, switch to it
@@ -801,7 +827,7 @@ public class One_RegisterAsProprietorBookingBuyingSilverCoinsFullWorkFlowTest {
                     + "[normalize-space(.)='Silver' or normalize-space(.)='Silver Coins']"));
             if (!silverTabs.isEmpty() && silverTabs.get(0).isDisplayed()) {
                 System.out.println("Switching to Silver tab.");
-                silverTabs.get(0).click();
+                safeClick(silverTabs.get(0));
             }
         }
 

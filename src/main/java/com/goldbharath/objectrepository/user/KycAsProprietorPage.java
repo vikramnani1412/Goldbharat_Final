@@ -156,45 +156,120 @@ public class KycAsProprietorPage {
 		Thread.sleep(2000);
 	}
 	
+	
+	// ---------- helpers ----------
+	private void scrollToElement(WebDriver driver, WebElement element)
+	{
+		((JavascriptExecutor) driver).executeScript(
+				"arguments[0].scrollIntoView({block:'center', inline:'center'});", element);
+	}
+
+	private void scrollAndClick(WebDriver driver, WebElement element)
+	{
+		scrollToElement(driver, element);
+		element.click();
+	}
+
+	private void scrollAndType(WebDriver driver, WebElement element, String text)
+	{
+		scrollToElement(driver, element);
+		element.sendKeys(text);
+	}
+
+	// ---------- method ----------
 	public void proprietorKycAfterRejecting(WebDriver driver, String Name, String PanNumber, String GstNumber, String BankName, String AccountNo, String IfscCode, String AccountHolderName) throws Exception
 	{
 		WebDriverUtility wUtil = new WebDriverUtility();
-		
-		String PanimagePath = System.getProperty("user.dir")+ "/src/test/resources/assets/PAN_Card.jpeg";
-		String GstimagePath = System.getProperty("user.dir")+ "/src/test/resources/assets/PAN_Card.jpeg";
-		
+
+		String PanimagePath = System.getProperty("user.dir") + "/src/test/resources/assets/PAN_Card.jpeg";
+		String GstimagePath = System.getProperty("user.dir") + "/src/test/resources/assets/PAN_Card.jpeg";
+
 		Thread.sleep(2000);
-		ClickHereLnk.click();
+		scrollToElement(driver, ClickHereLnk);
 		Thread.sleep(2000);
-		TypeDrpDwn.click();
+		scrollAndClick(driver, ClickHereLnk);
 		Thread.sleep(2000);
-		SelectProprietor.click();
+		scrollAndClick(driver, TypeDrpDwn);
 		Thread.sleep(2000);
-		ProprietorNameEdt.sendKeys(Name);
+		scrollAndClick(driver, SelectProprietor);
 		Thread.sleep(2000);
-		PanNumberEdt.sendKeys(PanNumber);
+		scrollAndType(driver, ProprietorNameEdt, Name);
 		Thread.sleep(2000);
-		UploadPanImageField.sendKeys(PanimagePath);
+		scrollAndType(driver, PanNumberEdt, PanNumber);
 		Thread.sleep(2000);
-		GstNumberEdt.sendKeys(GstNumber);
+		scrollAndType(driver, UploadPanImageField, PanimagePath);
 		Thread.sleep(2000);
-		UploadGstImageField.sendKeys(GstimagePath);
+		scrollAndType(driver, GstNumberEdt, GstNumber);
 		Thread.sleep(2000);
-		BankNameEdt.sendKeys(BankName);
+		scrollAndType(driver, UploadGstImageField, GstimagePath);
 		Thread.sleep(2000);
-		AcNumberEdt.sendKeys(AccountNo);
+		scrollAndType(driver, BankNameEdt, BankName);
 		Thread.sleep(2000);
-		IfscCodeEdt.sendKeys(IfscCode);
+		scrollAndType(driver, AcNumberEdt, AccountNo);
 		Thread.sleep(2000);
-		AccountHolderNameEdt.sendKeys(AccountHolderName);
+		scrollAndType(driver, IfscCodeEdt, IfscCode);
 		Thread.sleep(2000);
-		((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView({block:'center'});",SubmitBtn);
-		// Wait until clickable
+		scrollAndType(driver, AccountHolderNameEdt, AccountHolderName);
+		Thread.sleep(2000);
+
+		scrollToElement(driver, SubmitBtn);
 		wUtil.waitForElementToBeClickable(driver, SubmitBtn);
 		Thread.sleep(2000);
 		SubmitBtn.click();
 		Thread.sleep(2000);
 	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+//	public void proprietorKycAfterRejecting(WebDriver driver, String Name, String PanNumber, String GstNumber, String BankName, String AccountNo, String IfscCode, String AccountHolderName) throws Exception
+//	{
+//		WebDriverUtility wUtil = new WebDriverUtility();
+//		
+//		String PanimagePath = System.getProperty("user.dir")+ "/src/test/resources/assets/PAN_Card.jpeg";
+//		String GstimagePath = System.getProperty("user.dir")+ "/src/test/resources/assets/PAN_Card.jpeg";
+//		
+//		Thread.sleep(2000);
+//		ClickHereLnk.click();
+//		Thread.sleep(2000);
+//		TypeDrpDwn.click();
+//		Thread.sleep(2000);
+//		SelectProprietor.click();
+//		Thread.sleep(2000);
+//		ProprietorNameEdt.sendKeys(Name);
+//		Thread.sleep(2000);
+//		PanNumberEdt.sendKeys(PanNumber);
+//		Thread.sleep(2000);
+//		UploadPanImageField.sendKeys(PanimagePath);
+//		Thread.sleep(2000);
+//		GstNumberEdt.sendKeys(GstNumber);
+//		Thread.sleep(2000);
+//		UploadGstImageField.sendKeys(GstimagePath);
+//		Thread.sleep(2000);
+//		BankNameEdt.sendKeys(BankName);
+//		Thread.sleep(2000);
+//		AcNumberEdt.sendKeys(AccountNo);
+//		Thread.sleep(2000);
+//		IfscCodeEdt.sendKeys(IfscCode);
+//		Thread.sleep(2000);
+//		AccountHolderNameEdt.sendKeys(AccountHolderName);
+//		Thread.sleep(2000);
+//		((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView({block:'center'});",SubmitBtn);
+//		// Wait until clickable
+//		wUtil.waitForElementToBeClickable(driver, SubmitBtn);
+//		Thread.sleep(2000);
+//		SubmitBtn.click();
+//		Thread.sleep(2000);
+//	}
 	
 	
 	
